@@ -1,0 +1,8 @@
+EmployeeID,Username,AccountEnabled,Group
+E001,lisa.brady,True,Finance-Read
+E002,hello.kitty,True,Sales-Read
+E003,usahana,True,Finance-Read
+E004,pompompurin,True,IT-Read
+E005,keroppi,True,Finance-Read
+E006,tuxedo.sam,True,Sales-Read
+E007,charmmy.kitty,True,Marketing-Read

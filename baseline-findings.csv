@@ -1,0 +1,3 @@
+"Name","Username","Department","ActualGroup","Finding","NextStep"
+"Hello Kitty","hello.kitty","Sales","Sales-Read","Terminated employee account is still enabled","Verify offboarding and escalate for disablement"
+"Usahana","usahana","Marketing","Finance-Read","Group not approved for current department","Review access with the department owner"

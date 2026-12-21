@@ -1,0 +1,7 @@
+"Department","AllowedGroup"
+"Finance","Finance-Read"
+"Sales","Sales-Read"
+"Marketing","Marketing-Read"
+"IT","IT-Read"
+"Kitchen","Kitchen-Read"
+"Cybersecurity","Cybersecurity-Read"
